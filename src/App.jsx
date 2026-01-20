@@ -55,7 +55,7 @@ const Footer = () => {
   )
 }
 const App = () => {
-   const friends = [ 'Peter', "Jim"]
+   const friends = [ 'Peter', "Ms"]
     
   return (
     <div>
